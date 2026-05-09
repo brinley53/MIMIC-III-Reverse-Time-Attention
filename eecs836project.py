@@ -78,10 +78,12 @@ set_all_seeds(42)
 
 # mount dataset
 
-from google.colab import drive
-drive.mount('/content/gdrive')
+# google Drive 
+# from google.colab import drive
+# drive.mount('/content/gdrive')
 
 # variables
+# WILL HAVE TO CHANGE THE DATA DIR LOCATION TO WHERE THE DATASET IS
 data_dir = "/content/gdrive/My Drive/mimic-iii-clinical-database-1.4"
 W = 48 # input hours from admission for task 2
 
